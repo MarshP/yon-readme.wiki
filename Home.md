@@ -1,6 +1,6 @@
 * [About Yon and This Wiki](#about-yon-and-this-wiki)
 * [[Useful Locations]]
-  * [[Useful Locations/Player Bases]]
+  * [[Player Bases]]
   * [Mob and Resource Farms](#mob-and-resource-farms)
     * [Mob farms](#mob-farms)
     * [Resource farms](#resource-farms)
