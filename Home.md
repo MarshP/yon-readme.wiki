@@ -22,5 +22,3 @@ The more thorough Yon Gist is [maintained by OG](https://gist.github.com/ollyg/7
 If you want to edit the wiki just send me your github name and I will add you as collab. The wiki doesn't use faux-namespaces as the readme does, because too much ugh.
 
 *Note:* This wiki is public and so names are obfuscated - see the gist.
-
-> [[Home and contents|Home]]
