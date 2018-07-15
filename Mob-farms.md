@@ -1,4 +1,4 @@
-`Useful Locations - Mob and Resource Farms - Mob farms`
+Useful Locations -> Mob and Resource Farms -> Mob farms
 
 Mob and resource farms are built mainly for general use. If guests are ***not*** welcome to take resources that will be noted below. Just try to leave something for the next guest.
 
