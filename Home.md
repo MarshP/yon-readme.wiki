@@ -1,3 +1,4 @@
+## Contents
 * **[About Yon and This Wiki](#about-yon-and-this-wiki)**
 * **Useful Locations**
   * [[Player Bases]]
