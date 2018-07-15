@@ -13,6 +13,14 @@
   * [[End Transport]]
 * **[[Landmarks]]**
 
+
+***
+
+**I'M CONVERTING THE README - WILL REMOVE THIS NOTE WHEN DONE - PLEASE LEAVE ALONE UNTIL THEN - PROBABLY MON 16th**
+
+**I'M CONVERTING THE README - WILL REMOVE THIS NOTE WHEN DONE - PLEASE LEAVE ALONE UNTIL THEN - PROBABLY MON 16th**
+***
+
 ## About Yon and This Wiki
 
 Yon is a *Survival Mode* Minecraft Realm created and owned by DnC (of Oxford) and extensively built by him and friends over several years. You can see the terrain and biomes [on MineAtlas](http://mineatlas.com/?levelName=4966500929223253659&seed=4966500929223253659).
