@@ -1,15 +1,5 @@
-[About Yon and This Wiki](#about-yon-and-this-wiki)
+[[Wiki Home|Home]]
 
-**[[Useful Locations]]**
-* [[Player Bases]]
-[Mob and Resource Farms](#mob-and-resource-farms)
-    * [Mob farms](#mob-farms)
-    * [Resource farms](#resource-farms)
-  * [Enchantments and Other Villager Trades](#enchantments-and-other-villager-trades)
-  * [Communal and Borrowable Items](#communal-and-borrowable-items)
-  * [Maps](#maps)
-* [Transport](#transport)
-  * [Overworld Transport](#overworld-transport)
-  * [Nether Transport](#nether-transport)
-  * [End Transport](#end-transport)
-* [Landmarks](#landmarks)
+[[MineAtlas|http://mineatlas.com/?levelName=4966500929223253659&seed=4966500929223253659]]
+
+[[Gist|https://gist.github.com/ollyg/78e7bf8d3df70f7bb0727493dcb9ceaf#file-yon-realm-asciidoc]]
