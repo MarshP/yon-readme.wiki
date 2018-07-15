@@ -3,7 +3,7 @@
 
 There are display maps in various places:
 
-* A map of the [overworld railway](overworld-travel) at the Spawntown terminus
+* A map of the [overworld railway](overworld-transport) at the Spawntown terminus
 * Above the [Public Smeltery](communal-and-borrowable-items) in the nether
 * [MAMP's Smiley Base](player-bases), on wall outside south door
 * [DgC's Rainbow Castle](player-bases), North West Tower level 1 (nearest main entrance)
