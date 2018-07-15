@@ -1,0 +1,9 @@
+> Useful Locations
+>> Communal and Borrowable Items
+
+* The **public smeltery** is at the south end of the nether hub. Please refuel after heavy use.
+* **Ender pearls** can be farmed near the exit to The End, standing under the shelter there. Please drop a few in the nearby chest when you do this, and feel free to take some when short of time or without weapons.
+* See the section on [resource farms](resource-farms) for other shared items like **timber**.
+* MAMP keeps a chest with diamonds for loan in [his base](player-bases) - it is signed
+* MAMP and MrTrousers both have AFK fishing stations. MAMP's is not used by him so usually free.
+* The chests in the end hub next to the smeltery are full of items to borrow and replace later. This includes **sponges** and **beacons**.
