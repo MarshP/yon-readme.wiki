@@ -6,7 +6,7 @@ Players can be found near their main bases a lot of the time, as this is also wh
 
 |Player|Approx. Coordinates|Description|Overworld Directions|Notes, Features|
 |:--:|:--:|:-------------|:----------|:---|
-|Cleanskies|235, 604|Cleanskies' first house; a ranch house with flowers on the roof.|Follow the [Gravel Path](#transport) west out of Squaresville. The house is north of the path.|Beautiful glasshouses and a riot of flowers, set into ranch-like grounds with architectural sculptures.|
+|Cleanskies|235, 604|Cleanskies' first house; a ranch house with flowers on the roof.|Follow the [Gravel Path](overworld-transport) west out of Squaresville. The house is north of the path.|Beautiful glasshouses and a riot of flowers, set into ranch-like grounds with architectural sculptures.|
 |dp|250, 730<br>(underground)|dp's vaulted underground base. (Moria?)|Entrance under [Treehouse](#landmarks) to SW of Squaresville|Amazing hand-dug vaults with pillars worth the visit, plus some quacking surprises.|
 |DgC|800, 510|The Rainbow Castle|Follow the [Gravel Path](#transport) east from Squaresville, under the [SPPE](#transport) and beyond.|Set up as a proper visitor attraction with amazing megabuilds, diving boards, canals and more... Spend the day.|
 |DnC|255, 300|The acacia and cobble octagon.|Take either cobbled path east from Spawntown, or noth from Yondinium. The house is at the northernmost tip of Yondinium, just south of the river, a stone's throw from the 0,0 desert.|An oddly convoluted build, typical of DnC. The updtairs is one of the realm's only attempts at realistic furnishings. This house is less of a main base than others listed here, as DnC builds all over the realm as fancy takes him.|
