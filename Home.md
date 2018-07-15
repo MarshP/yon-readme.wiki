@@ -1,7 +1,7 @@
-* [About Yon and This Wiki](#about-yon-and-this-wiki)
+* **[About Yon and This Wiki](#about-yon-and-this-wiki)**
 * **Useful Locations**
   * [[Player Bases]]
-  * **Mob and Resource Farms**
+  * Mob and Resource Farms
     * [[Mob farms]]
     * [[Resource farms]]
   * [[Enchantments and Other Villager Trades]]
@@ -11,7 +11,7 @@
   * [[Overworld Transport]]
   * [[Nether Transport]]
   * [[End Transport]]
-* [[Landmarks]]
+* **[[Landmarks]]**
 
 ## About Yon and This Wiki
 
