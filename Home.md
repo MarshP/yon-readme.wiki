@@ -1,4 +1,5 @@
 ## Contents
+
 * **[About Yon and This Wiki](#about-yon-and-this-wiki)**
 * **Useful Locations**
   * [[Player Bases]]
@@ -13,14 +14,6 @@
   * [[Nether Transport]]
   * [[End Transport]]
 * **[[Landmarks]]**
-
-
-***
-
-**I'M CONVERTING THE README - WILL REMOVE THIS NOTE WHEN DONE - PLEASE LEAVE ALONE UNTIL THEN - PROBABLY MON 16th**
-
-**I'M CONVERTING THE README - WILL REMOVE THIS NOTE WHEN DONE - PLEASE LEAVE ALONE UNTIL THEN - PROBABLY MON 16th**
-***
 
 ## About Yon and This Wiki
 
