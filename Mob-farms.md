@@ -1,0 +1,23 @@
+`Useful Locations - Mob and Resource Farms - Mob farms`
+
+Mob and resource farms are built mainly for general use. If guests are ***not*** welcome to take resources that will be noted below. Just try to leave something for the next guest.
+
+There are many farms - you may want to ctrl-F for what you need.
+
+|Mob/Resources|Farms|Location and Travel|Notes|
+|----|----|----|----|
+|Blaze<br>- blaze rods|Blaze spawner|Take NW path out of nether hub and into nether fortress. Follow signs to the spawner. The killing and collection point is below the spawner on the ground floor, near the enchanting table and bookcases.|--|
+|Guardian<br>- prismarine shards, crystals<br>- (sea lanterns)<br>- fish (cod)<br>- ink|Guardian farm and ocean monument|Take NW path out of nether hub. Follow the path west past nether fort. **Beware ghasts here**, which can also hit and anger ZPMs. The signed and prismarine shrouded portal exits at -815, 40, -280 in the empty [ocean monument](landmarks).|Ink is a side-effect, see squid farms below.
+|Iron golem<br>- iron<br>- poppies|Korvar's iron farm|Take NW path out of nether hub. The portal is near the hub, before you reach the nether fortress, and signed. It exits near the farm which is at -264, 70, -234|--|
+|Multi-mob farm<br>- bones<br>- arrows<br>- rotten flesh<br>- string<br>- gunpowder<br>- etc.|Korvar's Spawntown tower mob farm|From Spawntown, just climb the nearby giant tower.|This is the most productive multi-mob farm. Also, you can jump off the top onto the slime block below. Top fun.<br><br>Note these farms are the only type to produce creepers and gunpowder.|
+|Multi-mob farm|MAMP's under-base mob farm|The farm is under [MAMP's base](player-bases) and will start working after the player has been in the base a short time.|This mob farm produces no spider drops.<br><br>Note these farms are the only type to produce creepers and gunpowder.
+|Skeleton<br>- bones<br>- arrows|Skeleton farm (A)|Take the nether railway to JK's jungle station. On exit do not take the nearby portal - go through the oak door and follow a short twisting corridor. The portal at the end exits to the farm at 472, 63, -2473|The farm is an attractive build from outside, looking south at it with jungle behind.
+|Skeleton|Skeleton farm (B)|Follow the path out of the SW of nether hub, then a short rail ride. Go past the portal at the end of the rail ride and down some steps. The portal there comes out at -621, 5, 2306 by the slime farm. A signed corridor next to the portal leads to the skeleton farm.|Drops are downstairs below the spawner.|
+|Slime<br>- slimeballs|Korvar's slime farm|Go down under Korvar's Spawntown house.|Built before slime chunks were confirmed - less productive|
+|Slime<br>- slimeballs|MAMP's slime farm|See skeleton farm (B), above|Huge meeting of 5 slime chunks and multi-floored, but not all dug out. Already productive but likely even more so in future.|
+|Spider<br>- string<br>- spider eyes|MrTrousers' WIP|Take the lift down to MrTrousers' mines under [his base](player-bases). Next to the lift is a signed corridor to the spawner.|Also see multi-mob spawners for spiders.|
+|Squid<br>- ink|Korvar's squid farm|In the desert close to 0,0. A portal from the nether hub exits nearby, then follow the tunnel immediately east of the portal and down a shaft.|--|
+|Squid|Guardian farm|See above for guardian farm directions.|Squid spawning and being killed by guardians is a useful side effect, but productive for ink.|
+|Wither skeleton<br>- wither skeleton skulls|DgC's wither skeleton farm|Take NW path out of nether hub, follow it into the nether fortress. Follow signs then red carpet to the farm.|Follow instructions on signs carefully! When you have 3 skulls, ask DgC to show you the easy Wither-killing area.|
+|Zombie<br>- rotten flesh<br>- various junk|MAMP's zombie arena|Take NW path out of nether hub. Instead of turning left into iron farm portal, continue north. The portal to the farm is just ahead and exits at -192, 66, -427.|Fun to use as it's switchable and daylight is guillotine. Rotten flesh can be [traded for emeralds](enchantments-and-Other-villager-trades). See also multi-mob farms for zombies.|
+|Zombie pigman<br>- XP<br>- gold<br>- enchanted swords|The gold and XP farm|Take the signed rail line upwards out of the nether hub. You may want to ask someone to show you the farm the first time you use it.|Gives XP and gold at ridiculous rates. Can falter if another player is in the nether splitting the mob cap. Swords are gained by fishing in the hoppers and collection chests before they're processed. **Do not attempt to take goods from the minecarts!**
