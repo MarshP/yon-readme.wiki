@@ -1,6 +1,7 @@
 > Useful Locations
 >> Communal and Borrowable Items
 
+* Most new players will start at Spawntown, where there's a chest of gifted odds and ends, but it's not always well stocked.
 * The **public smeltery** is at the south end of the nether hub. Please refuel after heavy use.
 * **Ender pearls** can be farmed near the exit to The End, standing under the shelter there. Please drop a few in the nearby chest when you do this, and feel free to take some when short of time or without weapons.
 * See the section on [resource farms](resource-farms) for other shared items like **timber**.
