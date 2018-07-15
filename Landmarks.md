@@ -1,0 +1,17 @@
+> Landmarks
+
+There are **several villages** of different styles or themes. Feel free to help expand them, in keeping with taste and maintaining perimiter security.
+
+See interesting houses including the **pretty pagoda** and **treehouse** (a house made of trees) south of Squaresville. Also **Korvar's gigantic pagoda** east of Spawntown cannot be missed (whether or not you want to).
+
+At the [Rainbow Castle](player-bases) see incredible mega builds of **dinosaur**, **spaceship** and **hexa-helix**. Also a **scale model of the Rainbow Castle**.
+
+The nether hub carpets form a **1:8 carpet tile map of the matching overworld** with suitable flora for flavour.
+
+After the first End Dragon was slain, the **sword that killed the End Dragon** and the **End Dragon's head** were wall-mounted in MAMP's and MrTrousers' bases, respectively.
+
+The **ocean monument** that houses the [guardian farm](mob-farms) can be visited from the surface. The portal needed is near to the farm portal. Wear good armour!
+
+A mysterious **red and white striped pylon** is high above JMcK's mountain base. Excellent for telling eleytra flyers they're nearly home.
+
+The **Great Nether Railway** is the largest build on the realm and takes 8 mins+ in the nether (an hour's overworld minecart journey). As well as being huge it's attractive in its own right, and goes to our first **Woodland Mansion** at 18350, -14757 overworld.
