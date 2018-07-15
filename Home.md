@@ -14,6 +14,7 @@
   * [[Nether Transport]]
   * [[End Transport]]
 * **[[Landmarks]]**
+* **[[Gallery]]**
 
 ## About Yon and This Wiki
 
