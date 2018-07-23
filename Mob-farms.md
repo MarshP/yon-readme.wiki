@@ -8,7 +8,7 @@ Mob and resource farms are built mainly for general use. If guests are ***not***
 
 There are many farms - you may want to ctrl-F for what you need.
 
-|Mob/Resources|Farms|Location and Travel|Notes|
+|Mob<br>- resources|Farms|Location and Travel|Notes|
 |----|----|----|----|
 |Blaze<br>- blaze rods|Blaze spawner|Take NW path out of nether hub and into nether fortress. Follow signs to the spawner. The killing and collection point is below the spawner on the ground floor, near the enchanting table and bookcases.|--|
 |Guardian<br>- prismarine shards, crystals<br>- (sea lanterns)<br>- fish (cod)<br>- ink|Guardian farm and ocean monument|Take NW path out of nether hub. Follow the path west past nether fort. **Beware ghasts here**, which can also hit and anger ZPMs. The signed and prismarine shrouded portal exits at -815, 40, -280 in the empty [ocean monument](landmarks).|Ink is a side-effect, see squid farms below.
