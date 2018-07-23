@@ -2,6 +2,8 @@
 >> Mob and Resource Farms
 >>> Mob farms
 
+**NOTE:** Mob farms with a water elevator were broken by update 1.13 and so will not work until fixed.
+
 Mob and resource farms are built mainly for general use. If guests are ***not*** welcome to take resources that will be noted below. Just try to leave something for the next guest.
 
 There are many farms - you may want to ctrl-F for what you need.
