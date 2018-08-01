@@ -16,4 +16,4 @@ A mysterious **red and white striped pylon** is high above JMcK's mountain base.
 
 The **Great Nether Railway** is the largest build on the realm and takes 8 mins+ in the nether (an hour's overworld minecart journey). As well as being huge it's attractive in its own right, and goes to our first **Woodland Mansion** at 18350, -14757 overworld.
 
-If you want to see a coral wonderland, head for **Brightyon**, situated near warm oceans - take a nether rail branch line from between the Rainbow Castle and Deadsville portals.
+If you want to see a coral wonderland, head for **Brightyon**, situated near warm oceans (at 4914, 1337 overworld) - take the nether rail branch line from between the Rainbow Castle and Deadsville portals.
