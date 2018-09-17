@@ -8,7 +8,7 @@ An **automated railway station** is under construction by MrTrousers; signs indi
 **Paths out of the nether hub** at the NW and SW, SE corners lead to:
 * NW path to nether fortress with [blaze spawner](mob-and-resource-farms) and [wither skeleton farm](mob-and-resource-farms), also to the [iron farm](mob-and-resource-farms) built by Korvar, and the [guardian farm](mob-and-resource-farms) for sea lanterns and prismarine.
 * SW path to various out-of-the-way housing, and also the [BIG slime farm](mob-and-resource-farms) and [skeleton farm (B)](mob-and-resource-farms) built by MAMP (a train goes part way).
-* SE to the Rainbow Castle and the [End Portal Stronghold](landmarks)
+* SE to the [End Portal Stronghold](landmarks), Deadsville, the Rainbow Castle, and Roundwell
 * North end of the hub is a portal leading into the 0,0 desert, where the [squid ink farm](mob-and-resource-farms) is located.
 
 **Railways out of the nether hub**, not counting little internal railways over walking distances:
