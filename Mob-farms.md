@@ -2,7 +2,9 @@
 >> Mob and Resource Farms
 >>> Mob farms
 
-**NOTE:** Mob farms with a water elevator were broken by update 1.13 and so will not work until fixed.
+**NOTE:** Mob farms with a water elevator were broken by update 1.13. Many have now been fixed, but not all.
+
+**NOTE 2:** Bad news! As of about 1.13.1, Aug/Sep 2018, hostile mob spawning has reduced substantially on the Realm, and so many of these mob farms yield very few mobs indeed. Sometimes you can trigger a fresh wave of spawns by going to the nether and back, and/or moving far enough away that the chunks unload.
 
 Mob and resource farms are built mainly for general use. If guests are ***not*** welcome to take resources that will be noted below. Just try to leave something for the next guest.
 
@@ -11,9 +13,10 @@ There are many farms - you may want to ctrl-F for what you need.
 |Mob<br>- resources|Farms|Location and Travel|Notes|
 |----|----|----|----|
 |Blaze<br>- blaze rods|Blaze spawner|Take NW path out of nether hub and into nether fortress. Follow signs to the spawner. The killing and collection point is below the spawner on the ground floor, near the enchanting table and bookcases.|--|
-|Drowned<br>- tridents?<br>- various 1.13 tba|MAMP's zombie drowner|Take NW path out of nether hub. Instead of turning left into iron farm portal, continue north. The portal to the farm is just ahead and exits at -192, 66, -427.|Follow the instructions!|
+|Drowned<br>- nautiluses, tridents|MAMP's zombie drowner|Take NW path out of nether hub. Instead of turning left into iron farm portal, continue north. The portal to the farm is just ahead and exits at -192, 66, -427.|Follow the instructions! [NB This one no longer works - drowned zombies do not drop anything but rotten flesh.]|
+|Drowned<br>- nautiluses, tridents?|DgC's river biome drowned farm|From Brightyon, head inland towards the huge thing in the sky, and take the bubble elevator up.|Wait at the killing zone, kill drowned with looting sword. Except very few now spawn.|
 |Guardian<br>- prismarine shards, crystals<br>- (sea lanterns)<br>- fish (cod)<br>- ink|Guardian farm and ocean monument|Take NW path out of nether hub. Follow the path west past nether fort. **Beware ghasts here**, which can also hit and anger ZPMs. The signed and prismarine shrouded portal exits at -815, 40, -280 in the empty [ocean monument](landmarks).|Ink is a side-effect, see squid farms below.
-|Iron golem<br>- iron<br>- poppies|Korvar's iron farm|Take NW path out of nether hub. The portal is near the hub, before you reach the nether fortress, and signed. It exits near the farm which is at -264, 70, -234|--|
+|Iron golem<br>- iron<br>- poppies|Korvar's iron farm|Take NW path out of nether hub. The portal is near the hub, before you reach the nether fortress, and signed. It exits near the farm which is at -264, 70, -234|Take what you need from the chest but leave at least one iron bar in every row but the last. Now with Phantom protection thanks to MAMP.|
 |Multi-mob farm<br>- bones<br>- arrows<br>- rotten flesh<br>- string<br>- gunpowder<br>- etc.|Korvar's Spawntown tower mob farm|From Spawntown, just climb the nearby giant tower.|This is the most productive multi-mob farm. Also, you can jump off the top onto the slime block below. Top fun.<br><br>Note these farms are the only type to produce creepers and gunpowder.|
 |Multi-mob farm|MAMP's under-base mob farm|The farm is under [MAMP's base](player-bases) and will start working after the player has been in the base a short time.|This mob farm produces no spider drops.<br><br>Note these farms are the only type to produce creepers and gunpowder.
 |Skeleton<br>- bones<br>- arrows|Skeleton farm (A)|Take the nether railway to JK's jungle station. On exit do not take the nearby portal - go through the oak door and follow a short twisting corridor. The portal at the end exits to the farm at 472, 63, -2473|The farm is an attractive build from outside, looking south at it with jungle behind.
