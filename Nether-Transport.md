@@ -12,7 +12,7 @@ An **automated railway station** is under construction by MrTrousers; signs indi
 * North end of the hub is a portal leading into the 0,0 desert, where the [squid ink farm](mob-and-resource-farms) is located.
 
 **Railways out of the nether hub**, not counting little internal railways over walking distances:
-* NE corner - Railway to Mesa and Ice Biomes by JK. This way for coloured clay!
+* NE corner - Railway to Mesa and Ice Biomes by JK. This way for coloured clay! (Spur at 539 / -104 to Ice Spikes biome for mining packed ice.)
 * E edge - [Great Nether Railway](landmarks) to the [Woodland Mansion](landmarks). This is entirely glassed and paved, and is probably the realm's biggest single build, made by Korvar.
 * Straight up - through the nether roof to the [XP and gold farm](mob-and-resource-farms)
   * A foot stairway ascend from the east of the hub to meet this train at the nether roof. This is also the route to the [Wither-killing space](mob-and-resource-farms)
