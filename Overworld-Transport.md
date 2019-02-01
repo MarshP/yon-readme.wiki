@@ -9,6 +9,8 @@ The **Savannah Plateau Pedestrian Expressway (SPPE)** built by MAMP is useful if
 
 * Half way along the SPPE, next to the beacon, there is a nether portal.
 
+The **Blue Streak** is a blue ice boatway lit by End rods and built by DgC. It goes like the clappers between the Rainbow Castle and Olly's Base with the waterfall. There are two intermediate stations: one near where it crosses the SPPE, and one just to the south of Yondinium. Drop a boat down, hop in, and just press forward. Don't try to steer or you'll spin hopelessly. Do remove your boat at the end so it doesn't obstruct the path for others. Boats on blue ice are currently (1.13.2) the fastest mode of travel in the game by some way, ahead of elytra.
+
 The **Gravel Path** is _mainly_ made of gravel and runs east-west all the way from the Rainbow Castle, under the SPPE, through Squaresville near the bookshop, to the swamp near OG's house. This is an underrated method of transport right through our central realm, ripe for improvement and protection.
 
 The **Pinkway** is a purpur elevated path running from the Rainbow Castle to the SPPE very near MAMP & JK's cliffside house, built by DgC.
