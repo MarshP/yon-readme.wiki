@@ -25,7 +25,7 @@ There are many farms - you may want to ctrl-F for what you need.
 |Slime<br>- slimeballs|Korvar's slime farm|Go down under Korvar's Spawntown house.|Built before slime chunks were confirmed - less productive|
 |Slime<br>- slimeballs|MAMP's slime farm|See skeleton farm (B), above|Huge meeting of 5 slime chunks and multi-floored, but not all dug out. Already productive but likely even more so in future.|
 |Spider<br>- string<br>- spider eyes|MrTrousers' WIP|Take the lift down to MrTrousers' mines under [his base](player-bases). Next to the lift is a signed corridor to the spawner.|Also see multi-mob spawners for spiders.|
-|Squid<br>- ink|Korvar's squid farm|In the desert close to 0,0. A portal from the nether hub exits nearby, then follow the tunnel immediately east of the portal and down a shaft.|--|
+|Squid<br>- ink|Korvar's squid farm|In the desert close to 0,0. A portal from the nether hub exits nearby, then follow the tunnel immediately east of the portal and down a shaft.|Alas, not working as of 1.13.2|
 |Squid|Guardian farm|See above for guardian farm directions.|Squid spawning and being killed by guardians is a useful side effect, but productive for ink.|
 |Wither skeleton<br>- wither skeleton skulls|DgC's wither skeleton farm|Take NW path out of nether hub, follow it into the nether fortress. Follow signs then red carpet to the farm.|Follow instructions on signs carefully! When you have 3 skulls, ask DgC to show you the easy Wither-killing area.|
 |Zombie|MAMP's river spawner|Stand on the cobble block in the river north of MAMP's base. After a while Zombies get elevated to the pen south of the river.|--|
