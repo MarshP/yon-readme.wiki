@@ -1,0 +1,21 @@
+This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
+
+2019-03-21: Rainbow Palace, new building near the Rainbow Castle
+
+2019-02-04: MrTrousers finds the fabled octagon of legend
+
+2019-02-03: MrTrousers fixes problems with the nether rail hub route to the gold/XP farm (see [[Overworld Transport]]))
+
+2019-02-01: Blue Streak, very fast ice boatway between Rainbow Castle and OG's place via Yondinium (see [[Overworld Transport]])
+
+2019-02-01: Pinkway, elevated walkway between Rainbow Castle and MAMP's smiley base (see [[Overworld Transport]])
+
+2018-11-14: Zombie pigmen gold/xp farm working again, with the update to 1.13.2 (see [[Mob farms]])
+
+2018-09-23: Minecrafternoon
+
+2018-08-18: Hostile mob farm above Spawntown extended (see [[Mob farms]]))
+
+2018-07-29: Minecrafternoon
+
+2018-07-??: Now we have a wither skeleton skull farm (see [[Mob farms]]), there are beacons for loan in the chests next to the public smeltery in the nether (see [[Communal and Borrowable items]])
