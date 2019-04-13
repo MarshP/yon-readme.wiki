@@ -2,9 +2,11 @@
 >> Mob and Resource Farms
 >>> Mob farms
 
-**NOTE:** Mob farms with a water elevator were broken by update 1.13. Many have now been fixed, but not all.
+**NOTE:** Mob farms with a water elevator were broken by update 1.13. Most have now been fixed, but not all.
 
 **NOTE 2:** Bad news! As of about 1.13.1, Aug/Sep 2018, hostile mob spawning has reduced substantially on the Realm, and so many of these mob farms yield very few mobs indeed. Sometimes you can trigger a fresh wave of spawns by going to the nether and back, and/or moving far enough away that the chunks unload.
+
+**NOTE 3:** Good news! As of about 1.13.2, Nov 2018, hostile mob spawning is back to working as before.
 
 Mob and resource farms are built mainly for general use. If guests are ***not*** welcome to take resources that will be noted below. Just try to leave something for the next guest.
 
