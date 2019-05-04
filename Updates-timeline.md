@@ -4,7 +4,7 @@ This page aims to give a quick highlight of major changes on Yon, so returning p
 
 2019-04-27: Realm updated to Minecraft 1.14. Sweet berries, bamboo, and scaffolding added to communal chest in the nether.
 
-2019-04-??: Circus Maximus, chariot raceway in front of the Rainbow Palace
+2019-04-??: Circus Maximus, chariot raceway in front of the Rainbow Palace, in progress
 
 2019-03-21: Rainbow Palace, new building near the Rainbow Castle
 
