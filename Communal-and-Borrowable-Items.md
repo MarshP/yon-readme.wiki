@@ -7,4 +7,4 @@
 * See the section on [resource farms](resource-farms) for other shared items like **timber**.
 * MAMP keeps a chest with diamonds for loan in [his base](player-bases) - it is signed
 * MAMP and MrTrousers both have AFK fishing stations. MAMP's is not used by him so usually free.
-* The chests in the end hub next to the smeltery are full of items to borrow and replace later. This includes **sponges**, **beacons**, and a **shulker box**.
+* The chests in the end hub next to the smeltery are full of items to borrow and replace later. This includes **sponges**, **beacons**, a **shulker box**, **bells**, **bamboo**, and **scaffolding**.
