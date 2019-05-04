@@ -8,6 +8,8 @@
 
 **NOTE 3:** Good news! As of about 1.13.2, Nov 2018, hostile mob spawning is back to working as before.
 
+**NOTE 4:** Bad news! As of 1.14, Apr 2019, the iron farm is not working, because of changes to village mechanics.
+
 Mob and resource farms are built mainly for general use. If guests are ***not*** welcome to take resources that will be noted below. Just try to leave something for the next guest.
 
 There are many farms - you may want to ctrl-F for what you need.
