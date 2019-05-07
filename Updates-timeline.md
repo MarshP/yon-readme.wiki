@@ -1,5 +1,7 @@
 This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
 
+2019-05-06: New 1.14 villagers set up in Deadsville, including a Mending one. There's currently a ?bug where they give you maximum discount on prices if (a) you cured them of being a zombie, or (b) they are trapped with their feet in water and open and close the trading UI repeatedly.
+
 2019-05-02: Item sorter and bulk storage silo added to the Rainbow Castle, in the store below entrance level (stairs and drop on right as you go in from the main entrance)
 
 2019-04-28: New 1.14 village mechanics sometimes cause old villagers to despawn after trading. Notable casualties so far: the cleric at the gold/XP farm and the double-Mending villager in MAMP's base. Roundwell, Deadsville and Rainbow Palace equipped with beds, work stations and bells. Bells added to communal chest in the nether.
