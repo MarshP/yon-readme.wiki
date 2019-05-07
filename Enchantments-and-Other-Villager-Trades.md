@@ -1,7 +1,7 @@
 > Useful Locations
 >> Enchantments and Other Villager Trades
 
-**NB** Villager trading changed dramatically in 1.14 (April/May 2019). Old villagers retain their trades, and sometimes do not lock, but sometimes despawn. Deadsville is currently (2019-05-06) the best bet for new villagers with very good deals, including Mending and Looting III.
+**NB** Villager trading changed dramatically in 1.14 (April/May 2019). Old villagers retain their trades, and do not always lock trades, but do sometimes despawn. Deadsville is currently (2019-05-06) the best bet for new villagers with very good deals, including Mending and Looting III.
 
 ~~When trading with villagers for enchantments, if you take the last one and the trade locks, please unlock it again (by making enough other trades with the villager).~~ [As of 1.14, villagers have to visit their own workstation to unlock their trades.]
 
