@@ -1,5 +1,7 @@
 This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
 
+2019-06-02 (ish): Realm now on 1.14.2. Lighting bug fixed. Some places that are well lit may have been in darkness since 1.14, so beware hostile of mobs in enclosed places.
+
 2019-05-14: Realm now on 1.14.1, villager discount bug fixed. You can still buy Mending from a Librarian trapped in a house in Deadsville, but for a more reasonable price.
 
 2019-05-06: There's currently a ?bug where villagers give you maximum discount on prices if (a) you cured them of being a zombie, or (b) they are trapped with their feet in water and open and close the trading UI repeatedly. In related news, in Deadsville there is a set of new 1.14 villagers trapped with their feet in water. Including a Cleric and a Librarian with Mending.
