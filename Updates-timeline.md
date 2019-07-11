@@ -1,6 +1,8 @@
 This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
 
-2019-07-04: There's a new stronghold. To find the connecting portal, head east out of the nether hub, past Janet's portals and through the yellow glass ghast screen. Or go out to the east up the stairs and then climb down, using the yellow glass as a signpost. The stronghold is huge. Most of it is lit up, but it connects to an abandoned mineshaft system that is not fully explored.
+2019-07-11: There's another new stronghold and End Portal. From the nether hub, go north and through the door in the green glass wall.
+
+2019-07-04: There's a new stronghold and End Portal. To find the connecting nether portal, head west out of the nether hub, past Janet's portals and through the yellow glass ghast screen. Or go out to the east up the stairs and then climb down, using the yellow glass as a signpost. The stronghold is huge. Most of it is lit up, but it connects to an abandoned mineshaft system that is not fully explored.
 
 2019-06-24: Realm now on 1.14.3. Illager patrols no longer spawn in places other hostile mobs can't (i.e. lighting space up now protects against them). There is a cow in a boat in a tree in the nether hub near Marsh's portal where you can get milk to dispel the Bad Omen effect (from killing a raid captain) to avoid triggering a Raid when you visit a village. Zombie pigmen aggro has changed, so you have to keep shooting them to make the gold/XP farm work.
 
