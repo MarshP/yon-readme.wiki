@@ -23,6 +23,6 @@ The **Gravel Path** is _mainly_ made of gravel and runs east-west all the way fr
 
 The **Pinkway** is a purpur elevated path running from the Rainbow Castle to the SPPE very near MAMP & JK's cliffside house, built by DgC.
 
-The **Naughty Path** goes from east of The Fingers (a folly, just south of Deadsville) to the big Hole dug by K.
+The **Naughty Path** goes from east of The Fingers (a folly, just south of Deadsville) to the big Hole dug by Korvar.
 
 [**Ender pearls**](communal-and-borrowable-items) speed up overworld travel considerably.
