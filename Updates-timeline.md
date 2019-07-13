@@ -1,5 +1,7 @@
 This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
 
+2019-07-13: New overworld pathway: the Naughty Path, a polished diorite path from the round thing to the east of The Fingers (a folly, south of Deadsville) to the very big hole being dug by Korvar.
+
 2019-07-11: There's third new stronghold and End Portal. From the nether hub, go north and through the door in the green glass wall and out on to the walkway above the lava lake.
 
 2019-07-04: There's a new stronghold and End Portal. To find the connecting nether portal, head west out of the nether hub, past Janet's portals and through the yellow glass ghast screen. Or go out to the east up the stairs and then climb down, using the yellow glass as a signpost. The stronghold is huge. Most of it is lit up, but it connects to an abandoned mineshaft system that is not fully explored.
