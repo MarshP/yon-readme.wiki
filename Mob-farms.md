@@ -10,6 +10,8 @@
 
 **NOTE 4:** Bad news! As of 1.14, Apr 2019, the iron farm is not working, because of changes to village mechanics.
 
+**NOTE 5:** Bad news and good news! At some point at or before 1.14.4, Jul 2019, the Brightyon ocean drowned farm stopped working again, but the Brightyon river drowned farm started working again! Basically, if one doesn't work, try the other.
+
 Mob and resource farms are built mainly for general use. If guests are ***not*** welcome to take resources that will be noted below. Just try to leave something for the next guest.
 
 There are many farms - you may want to ctrl-F for what you need.
@@ -18,8 +20,8 @@ There are many farms - you may want to ctrl-F for what you need.
 |----|----|----|----|
 |Blaze<br>- blaze rods|Blaze spawner|Take NW path out of nether hub and into nether fortress. Follow signs to the spawner. The killing and collection point is below the spawner on the ground floor, near the enchanting table and bookcases.|--|
 |Drowned<br>- nautiluses, tridents|MAMP's zombie drowner|Take NW path out of nether hub. Instead of turning left into iron farm portal, continue north. The portal to the farm is just ahead and exits at -192, 66, -427.|Follow the instructions! [NB This one no longer works - drowned zombies do not drop anything but rotten flesh.]|
-|Drowned<br>- nautiluses, tridents?|DgC's river biome drowned farm|From Brightyon, head inland towards the huge thing in the sky, and take the bubble elevator up.|Wait at the killing zone, kill drowned with looting sword. Except very few now spawn in this one.|
-|Drowned<br>- nautiluses, tridents|DgC's ocean biome drowned farm|Through the nether portal behind the Brightyon one. Or sail to the SE following the markers and go up the bubble elevator.|Walk along the skyway, wait at the killing zone, kill drowned with looting sword. This one works! Some of the time, at least.|
+|Drowned<br>- nautiluses, tridents?|DgC's river biome drowned farm|From Brightyon, head inland towards the huge thing in the sky, and take the bubble elevator up.|Wait at the killing zone, kill drowned with looting sword. This one stopped working, but is working again very nicely as of July 2019.|
+|Drowned<br>- nautiluses, tridents|DgC's ocean biome drowned farm|Through the nether portal behind the Brightyon one. Or sail to the SE following the markers and go up the bubble elevator.|Walk along the skyway, wait at the killing zone, kill drowned with looting sword. This one was working, but has now (July 2019) stopped.|
 |Guardian<br>- prismarine shards, crystals<br>- (sea lanterns)<br>- fish (cod)<br>- ink|Guardian farm and ocean monument|Take NW path out of nether hub. Follow the path west past nether fort. **Beware ghasts here**, which can also hit and anger ZPMs. The signed and prismarine shrouded portal exits at -815, 40, -280 in the empty [ocean monument](landmarks).|Ink is a side-effect, see squid farms below.
 |Iron golem<br>- iron<br>- poppies|Korvar's iron farm|Take NW path out of nether hub. The portal is near the hub, before you reach the nether fortress, and signed. It exits near the farm which is at -264, 70, -234|Take what you need from the chest but leave at least one iron bar in every row but the last. Now with Phantom protection thanks to MAMP.<br><b>NB Not working since 1.14 update to village mechanics.</b>|
 |Multi-mob farm<br>- bones<br>- arrows<br>- rotten flesh<br>- string<br>- gunpowder<br>- etc.|Korvar's Spawntown tower mob farm|From Spawntown, just climb the nearby giant tower.|This is the most productive multi-mob farm. Also, you can jump off the top onto the slime block below. Top fun.<br><br>Note these farms are the only type to produce creepers and gunpowder.|
