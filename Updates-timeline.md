@@ -1,5 +1,7 @@
 This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
 
+2019-07-19: Realm now on 1.14.4.
+
 2019-07-13: New overworld pathway: the Naughty Path, a polished diorite path from the round thing to the east of The Fingers (a folly, south of Deadsville) to the very big hole being dug by Korvar.
 
 2019-07-11: There's third new stronghold and End Portal. From the nether hub, go north and through the door in the green glass wall and out on to the walkway above the lava lake.
