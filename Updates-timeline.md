@@ -1,5 +1,7 @@
 This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
 
+2019-11-16: Rainbow semisubmersible Trading Hall now open. Portal just beyond the other rainbow ones. Range of new villagers with useful trades, including many Enchantments, including Mending and Looting III.
+
 2019-10-25: Brightyon-on-Sea now has a complex of research labs connected by underwater glass tunnels. (Take the nether railway line from the rainbow area.)
 
 2019-09-30: Ocean monument has been drained (and the cave systems below lit up), so the spawn rates in the guardian farm are now much higher.
