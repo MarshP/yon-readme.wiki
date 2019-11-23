@@ -1,6 +1,10 @@
 This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
 
-2019-11-16: Rainbow semisubmersible Trading Hall now open. Portal just beyond the other rainbow ones. Range of new villagers with useful trades, including many Enchantments, including Mending and Looting III.
+2019-11-22: New iron farm operational, same portal as the old iron farm. Gives lots of iron. Old iron farm converted to a secure villager breeding centre (help yourself to them if you want villagers, they repopulate themselves).
+
+2019-11-16: Rainbow semisubmersible Trading Hall now open. Portal just beyond the other rainbow ones. Range of new villagers with useful trades, including many enchantments (Mending and Looting III).
+
+2019-11-??: Gold/XP farm tweaked to work better: added 'alarm' zombie pigmen, trapped on small platforms beyond the edge of the spawning platform, where they can see the player but can't get to them, which keeps the aggro going. Try not to shoot them.
 
 2019-10-25: Brightyon-on-Sea now has a complex of research labs connected by underwater glass tunnels. (Take the nether railway line from the rainbow area.)
 
@@ -14,7 +18,7 @@ This page aims to give a quick highlight of major changes on Yon, so returning p
 
 2019-07-04: There's a new stronghold and End Portal. To find the connecting nether portal, head west out of the nether hub, past Janet's portals and through the yellow glass ghast screen. Or go out to the east up the stairs and then climb down, using the yellow glass as a signpost. The stronghold is huge. Most of it is lit up, but it connects to an abandoned mineshaft system that is not fully explored.
 
-2019-06-24: Realm now on 1.14.3. Illager patrols no longer spawn in places other hostile mobs can't (i.e. lighting space up now protects against them). There is a cow in a boat in a tree in the nether hub near Marsh's portal where you can get milk to dispel the Bad Omen effect (from killing a raid captain) to avoid triggering a Raid when you visit a village. Zombie pigmen aggro has changed, so you have to keep shooting them to make the gold/XP farm work.
+2019-06-24: Realm now on 1.14.3. Illager patrols no longer spawn in places other hostile mobs can't (i.e. lighting space up now protects against them). There is a cow in a boat in a tree in the nether hub near Marsh's portal where you can get milk to dispel the Bad Omen effect (from killing a raid captain with the banner) to avoid triggering a Raid when you visit a village. Zombie pigmen aggro has changed, so you have to keep shooting them to make the gold/XP farm work.
 
 2019-06-15 (ish): Korvar is digging a very big hole. If you go from the hub, in the secondary group of portals with the rainbow carpet, if you take the far-right exit, and take the second left (after the gates with the pressure plates), and go along there, the portal's around the corner. Co-ords 199 63 103 in the nether, 1577 68 844 in the real world.
 
@@ -22,7 +26,7 @@ This page aims to give a quick highlight of major changes on Yon, so returning p
 
 2019-05-14: Realm now on 1.14.1, villager discount bug fixed. You can still buy Mending from a Librarian trapped in a house in Deadsville, but for a more reasonable price.
 
-2019-05-06: There's currently a ?bug where villagers give you maximum discount on prices if (a) you cured them of being a zombie, or (b) they are trapped with their feet in water and open and close the trading UI repeatedly. In related news, in Deadsville there is a set of new 1.14 villagers trapped with their feet in water. Including a Cleric and a Librarian with Mending.
+2019-05-06: There's currently a ?bug [later fixed] where villagers give you maximum discount on prices if (a) you cured them of being a zombie, or (b) they are trapped with their feet in water and open and close the trading UI repeatedly. In related news, in Deadsville there is a set of new 1.14 villagers trapped with their feet in water. Including a Cleric and a Librarian with Mending.
 
 2019-05-02: Item sorter and bulk storage silo added to the Rainbow Castle, in the store below entrance level (stairs and drop on right as you go in from the main entrance)
 
