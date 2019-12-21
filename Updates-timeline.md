@@ -1,6 +1,12 @@
 This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
 
-2019-11-22: New iron farm operational, same portal as the old iron farm. Gives lots of iron. Old iron farm converted to a secure villager breeding centre (help yourself to them if you want villagers, they repopulate themselves).
+2019-12-21: Realm now on 1.15.1. Two cleric villagers placed in the gold/XP farm for trading of rotten flesh and gold. Take care not to accidentally click on their beds: they explode. The obsidian blast chamber reduces the knock-on damage to the farm, but it's still annoying to rebuild and fetch two new villagers.
+
+2019-12-16: Two rainbow tunnels added connecting the Rainbow Castle and the Rainbow Palace, one in the air, one deep below ground at mining level.
+
+2019-12-12: Spawntown has villager inhabitants again! New secure villager breeder, Irondene, added on the edge of the village. The baby villagers drop out in to Spawntown.
+
+2019-11-22: New iron farm operational, same portal as the old iron farm. Gives lots of iron. Old iron farm converted to a secure villager breeding centre. Help yourself to villagers if you want them; they repopulate themselves.
 
 2019-11-16: Rainbow semisubmersible Trading Hall now open. Portal just beyond the other rainbow ones. Range of new villagers with useful trades, including many enchantments (Mending and Looting III).
 
