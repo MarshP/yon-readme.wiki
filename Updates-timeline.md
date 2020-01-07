@@ -1,5 +1,7 @@
 This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
 
+2020-01-07: Coverage expanded in the Map Cave in the Rainbow Castle (from the Central Tower, drop down to mine level, follow the sign). Now reaches from Janet's bases in the West to Korvar's Hole in the East, and from the Iron Farm in the North West to Roundwell and a thing under construction in the South East.
+
 2019-12-21: Realm now on 1.15.1. Two cleric villagers placed in the gold/XP farm for trading of rotten flesh and gold. Take care not to accidentally click on their beds: they explode. The obsidian blast chamber reduces the knock-on damage to the farm, but it's still annoying to rebuild and fetch two new villagers.
 
 2019-12-16: Two rainbow tunnels added connecting the Rainbow Castle and the Rainbow Palace, one in the air, one deep below ground at mining level.
