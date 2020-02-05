@@ -20,6 +20,7 @@ There are many farms - you may want to ctrl-F for what you need.
 
 |Mob<br>- resources|Farms|Location and Travel|Notes|
 |----|----|----|----|
+|Bees<br>- honey blocks, honeycomb|Bee farm|On a far End island. Go to the End via an End Portal in a Stronghold. Then follow the straight line channel and then up the end brick staircase to the End Gateway, the bedrocky thing that spawned when the Ender Dragon was killed. Use the trapdoor to squash you one block high so you can go through.|There's a bee breeder, a honeycomb farm, and two honey bottle farms.|
 |Blaze<br>- blaze rods|Blaze spawner|Take NW path out of nether hub and into nether fortress. Follow signs to the spawner. The killing and collection point is below the spawner on the ground floor, near the enchanting table and bookcases.|--|
 |Drowned<br>- nautiluses, tridents|MAMP's zombie drowner|Take NW path out of nether hub. Instead of turning left into iron farm portal, continue north. The portal to the farm is just ahead and exits at -192, 66, -427.|Follow the instructions! [NB This one no longer works - drowned zombies do not drop anything but rotten flesh.]|
 |Drowned<br>- nautiluses, tridents?|DgC's river biome drowned farm|From Brightyon, head inland towards the huge thing in the sky, and take the bubble elevator up.|Wait at the killing zone, kill drowned with looting sword. This one stopped working, but is working again very nicely as of July 2019.|
