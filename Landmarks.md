@@ -4,7 +4,9 @@ There are **several villages** of different styles or themes. Feel free to help 
 
 See interesting houses including the **pretty pagoda** and **treehouse** (a house made of trees) south of Squaresville. Also **Korvar's gigantic pagoda** east of Spawntown cannot be missed (whether or not you want to).
 
-At the [Rainbow Castle](player-bases) see incredible mega builds of **dinosaur**, **spaceship** and **hexa-helix**. Also a **scale model of the Rainbow Castle**. Don't forget to check out the nearby **Rainbow Palace**.
+At the [Rainbow Castle](player-bases) see incredible mega builds of **dinosaur**, **spaceship** and **hexa-helix**. Also a **scale model of the Rainbow Castle**. Don't forget to check out the nearby **Rainbow Palace** and  **Circus Maximus** chariot raceway, and the upper and lower **Rainbow Tunnels**.
+
+Between Spawntown and Yondinium to their west, and the Rainbow complex to their east, you'll find the six **Cooling Towers**, in decreasing height order as you go north, a tribute to the now-demolished Didcot A Power Station.
 
 The nether hub carpets form a **1:8 carpet tile map of the matching overworld** with suitable flora for flavour.
 
