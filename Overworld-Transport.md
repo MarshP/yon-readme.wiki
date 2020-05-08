@@ -19,7 +19,7 @@ The **Blue Streak** is a blue ice boatway lit by End rods and built by DgC. It g
 6. Break the boat (but not the ice!) to get it out of the way for other travellers.
 7. If you borrowed a boat from a chest where you started, put it in the chest at the end for others.
 
-The **Gravel Path** is _mainly_ made of gravel and runs east-west all the way from the Rainbow Castle, through the largest Cooling Tower, under the SPPE, through Squaresville near the bookshop, to the swamp near OG's house. This is an underrated method of transport right through our central realm, ripe for improvement and protection.
+The **Gravel Path** is _mainly_ made of gravel and runs east-west all the way from Deadsville just south of the Rainbow Castle, through Cooling Tower Number 1, under the SPPE, through Squaresville near the bookshop, to the swamp near OG's house. This is an underrated method of transport right through our central realm, ripe for improvement and protection.
 
 The **Pinkway** is a purpur elevated path running from the Rainbow Castle to the SPPE very near MAMP & JK's cliffside house, built by DgC.
 
