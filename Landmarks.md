@@ -6,7 +6,7 @@ See interesting houses including the **pretty pagoda** and **treehouse** (a hous
 
 At the [Rainbow Castle](player-bases) see incredible mega builds of **dinosaur**, **spaceship** and **hexa-helix**. Also a **scale model of the Rainbow Castle**. Don't forget to check out the nearby **Rainbow Palace** and  **Circus Maximus** chariot raceway, and the upper and lower **Rainbow Tunnels**.
 
-Between Spawntown and Yondinium to their west, and the Rainbow complex to their east, you'll find the six **Cooling Towers**, in decreasing height order as you go north, a tribute to the now-demolished Didcot A Power Station.
+Between Spawntown and Yondinium to their west, and the Rainbow complex to their east, you'll find the six **Cooling Towers**, in decreasing height order as you go north, a tribute to the now-demolished Didcot A Power Station. They're easily visible from the Pinkway (between MAMP's base and the Rainbow Castle) and also from the Savannah Plateau Pedestrian Expressway if you have your render distance set far enough.
 
 The nether hub carpets form a **1:8 carpet tile map of the matching overworld** with suitable flora for flavour.
 
