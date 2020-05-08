@@ -18,4 +18,4 @@ An **automated railway station** is under construction by MrTrousers; signs indi
   * A foot stairway ascend from the east of the hub to meet this train at the nether roof. This is also the route to the [Wither-killing space](mob-and-resource-farms)
 * North and down - to the jungle biomes and [skeleton farm (A)](mob-and-resource-farms)
 * South and down - to Nova Bioma, with jungle and taiga biomes.
-* SE from near the Rainbow Castle and Deadsville portals to Brightyon (warm ocean).
+* SE from near the Rainbow Castle and Deadsville portals to Brightyon (warm ocean), with intermediate stop to change for the Pillager Outpost.
