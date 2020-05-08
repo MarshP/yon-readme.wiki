@@ -1,5 +1,9 @@
 This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
 
+2020-05-07: Six Cooling Towers added, in decreasing size, between the Pinkway and the SPPE, a tribute to the now-demolished Didcot A Power Station. Number 2 is life size (114 m high).
+
+2020-04-??: Raid Farm added. It's a bit complex and fiddly. You need to get Bad Omen first, by killing a pillager with an ominous banner. These spawn occasionally as part of pillager patrols, and also by the Pillager Outpost. (At a stop on the nether rail from the rainbow area to Brightyon.) Then go in to the raid farm from the portal near maximum height in the nether (_not_ the lower one). Full instructions in signs at the farm and here in the [[Mob farms]] list.
+
 2020-02-05: Honey and honeycomb farm built in The End, on one of the far islands, which you can use to make honey blocks and honeycomb blocks. From the entry space, follow the cut through to the endstone ramp to the End Gateway (the portal that spawned when the Ender Dragon died). You can throw an ender peal in to the portal, or use the trapdoor to squash yourself down to one block height to crawl through. If you take honey to make honey blocks, please leave the empty bottles, and ideally refill the dispensers so there are an equal number of bottles in every slot (typically 14).
 
 2020-01-23: Realm now on 1.15.2. Bees now sometimes spawn in bee nests when oak or birch saplings grow in to trees.
