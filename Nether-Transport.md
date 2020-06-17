@@ -1,12 +1,15 @@
 > Transport
->> Nether Transport
+
+There are two nether transport networks, one at ground level (or anyway below the roof), and one just above the nether roof.
+
+>> Nether Transport - ground level
 
 The nether hub is a large area carpeted with a map of the overworld. Portals are mainly within sight of each other and well signed.
 
 An **automated railway station** is under construction by MrTrousers; signs indicate which lines are functioning so far.
 
 **Paths out of the nether hub** at the NW and SW, SE corners lead to:
-* NW path to nether fortress with [blaze spawner](mob-and-resource-farms) and [wither skeleton farm](mob-and-resource-farms), also to the [iron farm](mob-and-resource-farms) built by Korvar, and the [guardian farm](mob-and-resource-farms) for sea lanterns and prismarine.
+* NW path to nether fortress with [blaze spawner](mob-and-resource-farms) and [wither skeleton farm](mob-and-resource-farms), also to the [iron farm](mob-and-resource-farms) built by Korvar and updated by DgC, and the [guardian farm](mob-and-resource-farms) for sea lanterns and prismarine.
 * SW path to various out-of-the-way housing, and also the [BIG slime farm](mob-and-resource-farms) and [skeleton farm (B)](mob-and-resource-farms) built by MAMP (a train goes part way).
 * SE to the [End Portal Stronghold](landmarks), Deadsville, the Rainbow Castle, and Roundwell
 * North end of the hub is a portal leading into the 0,0 desert, where the [squid ink farm](mob-and-resource-farms) is located.
@@ -19,3 +22,10 @@ An **automated railway station** is under construction by MrTrousers; signs indi
 * North and down - to the jungle biomes and [skeleton farm (A)](mob-and-resource-farms)
 * South and down - to Nova Bioma, with jungle and taiga biomes.
 * SE from near the Rainbow Castle and Deadsville portals to Brightyon (warm ocean), with intermediate stop to change for the Pillager Outpost.
+
+>> Nether transport - roof level
+
+Above the nether roof is a network of carpet paths. It's safer up here (no mobs spawn at all), there's nothing in the way, and it's marginally faster if you have elytra. 
+
+Portals at the top of water elevators in the overworld connect to nether roof portals, at Spawntown, the Iron Farm, the Guardian Farm, the Rainbow Castle, Brightyon, and a new water elevator complex in the desert for the Gold/XP farm. The desert water elevator also goes all the way up so you don't need the railway to the farm any more.
+
