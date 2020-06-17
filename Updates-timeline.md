@@ -1,5 +1,7 @@
 This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
 
+2020-06-??: New nether portal network added on top of the nether roof, now portals connect properly up there. Water elevators in the overworld take you to nether roof portals, at Spawntown, Iron Farm, Ocean Monument/Prismarine Farm, Rainbow Castle, and more. This has also changed the Gold/XP portals so they connect to a new water elevator system in the desert rather than to Spawntown/MAMP's base.
+
 2020-05-07: Six Cooling Towers added, in decreasing size, between the Pinkway and the SPPE, a tribute to the now-demolished Didcot A Power Station. Number 2 is life size (114 m high).
 
 2020-04-??: Raid Farm added. It's a bit complex and fiddly. You need to get Bad Omen first, by killing a pillager with an ominous banner. These spawn occasionally as part of pillager patrols, and also by the Pillager Outpost. (At a stop on the nether rail from the rainbow area to Brightyon.) Then go in to the raid farm from the portal near maximum height in the nether (_not_ the lower one). Full instructions in signs at the farm and here in the [[Mob farms]] list.
