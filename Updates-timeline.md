@@ -1,5 +1,7 @@
 This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
 
+2020-06-26: Realm now on 1.16.1, the Nether Update! Beware of piglins in the nether who may attack on sight if you're not wearing a piece of gold armour. Crimson and warped nylium available for loan in the loan chest in the nether hub. (You can use it to make more nylium by bonemealing netherrack placed next to nylium.)
+
 2020-06-??: New nether portal network added on top of the nether roof, now portals connect properly up there. Water elevators in the overworld take you to nether roof portals, at Spawntown, Iron Farm, Ocean Monument/Prismarine Farm, Rainbow Castle, Brightyon, and more. This has also changed the Gold/XP portals so they connect to a new water elevator system in the desert rather than to Spawntown/MAMP's base, so you can water elevator all the way up as an alternative to the nether railway line that is currently (June 2020) a bit broken.
 
 2020-05-07: Six Cooling Towers added, in decreasing size, between the Pinkway and the SPPE, a tribute to the now-demolished Didcot A Power Station. Number 2 is life size (114 m high).
