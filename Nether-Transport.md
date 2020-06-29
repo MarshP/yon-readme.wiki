@@ -27,5 +27,18 @@ An **automated railway station** is under construction by MrTrousers; signs indi
 
 Above the nether roof is a network of carpet paths. It's safer up here (no mobs spawn at all), there's nothing in the way, and it's marginally faster if you have elytra. 
 
-Portals at the top of water elevators in the overworld connect to nether roof portals, at Spawntown, the Iron Farm, the Guardian Farm, the Rainbow Castle, Brightyon, and a new water elevator complex in the desert for the Gold/XP farm. The desert water elevator also goes all the way up so you don't need the railway to the farm any more.
+Portals at the top of water elevators in the overworld connect to nether roof portals, at Spawntown, the Iron Farm, the Guardian Farm, the Rainbow Castle, Brightyon, and a new water elevator complex in the desert for the Gold/XP farm. The desert water elevator also has a section  all the way up to near build height, so you don't need the railway to the farm any more.
+
+Routes from the nether hub:
+* Cyan = Guardian farm
+* White = Iron Farm
+* Yellow = gold farm (short)
+* Rainbow - Rainbow Castle
+
+Routes from the Rainbow Castle:
+* Rainbow = back to nether hub (!)
+* Lime = Raid Farm (emeralds)
+* Brown = Pillager outpost (no water elevator)
+* Blue = Brightyon
+* Red or Pink? = new nether base (forthcoming)
 
