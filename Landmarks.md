@@ -14,8 +14,8 @@ After the first End Dragon was slain, the **sword that killed the End Dragon** a
 
 The **ocean monument** that houses the [guardian farm](mob-farms) can be visited from the surface. The portal needed is near to the farm portal. It's now been drained, so is much safer to visit.
 
-A mysterious **red and white striped pylon** is high above JMcK's mountain base. Excellent for telling eleytra flyers they're nearly home.
+A mysterious **red and white striped pylon** is high above JMcK's mountain base. Excellent for telling elytra flyers they're nearly home.
 
 The **Great Nether Railway** is the largest build on the realm and takes 8 mins+ in the nether (an hour's overworld minecart journey). As well as being huge it's attractive in its own right, and goes to our first **Woodland Mansion** at 18350, -14757 overworld.
 
-If you want to see a coral wonderland, head for **Brightyon**, situated near warm oceans (at 4914, 1337 overworld) - take the nether rail branch line from between the Rainbow Castle and Deadsville portals. There is a research station, with three large glass laboratories linked by an underwater glass tunnel.
+If you want to see a coral wonderland, head for **Brightyon**, situated near warm oceans (at 4914, 1337 overworld) - take the nether rail branch line from between the Rainbow Castle and Deadsville portals. There is a research station, with three large glass laboratories linked by an underwater glass tunnel, and visiting Professor Bob McCrachan.
