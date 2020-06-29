@@ -7,4 +7,4 @@
 * See the section on [resource farms](resource-farms) for other shared items like **timber**.
 * MAMP keeps a chest with diamonds for loan in [his base](player-bases) - it is signed
 * MAMP and MrTrousers both have AFK fishing stations. MAMP's is not used by him so usually free.
-* The chests in the end hub next to the smeltery are full of items to borrow and replace later. This includes **sponges**, **beacons**, a **shulker box**, **sweet berries**, **bamboo**, **scaffolding**, and **bells**. There's a book you can write in to let people know if you've borrowed something. There's are also many **Totems of Undying** in those chests, which are free to take.
+* The chests in the nether hub next to the smeltery are full of items to borrow and replace later. This includes **sponges**, **beacons**, a **shulker box**, **sweet berries**, **bamboo**, **scaffolding**, **bells**, plus **crimson nylium** and **warped nylium**. There's a book you can write in to let people know if you've borrowed something. There are also many **Totems of Undying** in those chests, which are free to take.
