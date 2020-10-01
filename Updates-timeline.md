@@ -1,5 +1,9 @@
 This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
 
+2020-09-30: Realm now on 1.16.3. Nether portal roof network extended to connect to the Hole and to Clactyon-on-Lava, where there are the new nether biomes, via an ice boat/minecart track.
+
+2020-07-??: New Library finished, based on the Long Room at Trinity College Dublin, to the south of the Rainbow Palace, on the gravel path from Deadsville to Yondinium.
+
 2020-06-26: Realm now on 1.16.1, the Nether Update! Beware of piglins in the nether who may attack on sight if you're not wearing a piece of gold armour. Crimson and warped nylium available for loan in the loan chest in the nether hub. (You can use nylium to make more nylium by bonemealing netherrack placed next to nylium.) If you go exploring, be aware that the nether is even harsher than it was, and are advised to take a Totem of Undying or two from the free stuff chest in the nether hub, and remember to hold it in your off hand all the time.
 
 2020-06-21: New build at Brightyon Marine Preserve and Research Labs (blue carpet path on nether roof from Rainbow Castle). Visiting scholar Prof Bob McCrachan has arrived but is not quite what the lab folks were expecting. 
