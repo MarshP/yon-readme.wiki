@@ -34,11 +34,12 @@ Routes from the nether hub:
 * White = Iron Farm
 * Yellow = gold farm (short)
 * Rainbow - Rainbow Castle
+* Grey - the Hole
 
 Routes from the Rainbow Castle:
 * Rainbow = back to nether hub (!)
 * Lime = Raid Farm (emeralds)
 * Brown = Pillager outpost (no water elevator)
-* Blue = Brightyon
-* Red or Pink? = new nether base (forthcoming)
+* Blue = Brightyon on Sea
+* Ice boat = Clapyon Junction and then Clactyon on Lava, new nether biomes
 
