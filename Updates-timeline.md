@@ -1,5 +1,9 @@
 This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
 
+2020-10-16: New blaze farm added. Follow the signs in the nether fortress, or the orange carpet path on the nether roof.
+
+2020-10-01ish: Piglin trading post added on the nether roof at Clapyon Junction, via the ice boat track from the Rainbow Castle.
+
 2020-09-30: Realm now on 1.16.3. Nether portal roof network extended to connect to the Hole and to Clactyon-on-Lava, where there are the new nether biomes, via an ice boat/minecart track.
 
 2020-07-??: New Library finished, based on the Long Room at Trinity College Dublin, to the south of the Rainbow Palace, on the gravel path from Deadsville to Yondinium.
