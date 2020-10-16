@@ -32,7 +32,8 @@ Portals at the top of water elevators in the overworld connect to nether roof po
 Routes from the nether hub:
 * Cyan = Guardian farm
 * White = Iron Farm
-* Yellow = gold farm (short)
+* Yellow = Gold farm (short)
+* Orange = New Blaze Farm
 * Rainbow - Rainbow Castle
 * Grey - the Hole
 
