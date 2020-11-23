@@ -1,5 +1,9 @@
 This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
 
+2020-11-23: New squid farm for ink sacs. Follow the winding black path south from the Rainbow Palace, through the library, and on, then zoom up the bubble column and wait for the ink sacs to arrive. Doesn't work if anyone else is in the overworld.
+
+2020-11-??: Gold/XP farm tweaked and extended for recent mechanics. The ordinary piglins now fall down a separate trap, which stops them filling up the mob cap and reducing the rates. Added a second sorting line and switched the furnaces for blast furnaces to keep up with the new, improved rates.
+
 2020-10-16: New blaze farm added. Follow the signs in the nether fortress, or the orange carpet path on the nether roof.
 
 2020-10-01ish: Piglin trading post added on the nether roof at Clapyon Junction, via the ice boat track from the Rainbow Castle.
