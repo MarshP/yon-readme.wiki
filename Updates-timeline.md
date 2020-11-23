@@ -2,7 +2,7 @@ This page aims to give a quick highlight of major changes on Yon, so returning p
 
 2020-11-23: New squid farm for ink sacs. Follow the winding black path south from the Rainbow Palace, through the library, and on, then zoom up the bubble column and wait for the ink sacs to arrive. Doesn't work if anyone else is in the overworld.
 
-2020-11-??: Gold/XP farm tweaked and extended for recent mechanics. The ordinary piglins now fall down a separate trap, which stops them filling up the mob cap and reducing the rates. Added a second sorting line and switched the furnaces for blast furnaces to keep up with the new, improved rates.
+2020-11-??: Realm now on 1.16.4. Gold/XP farm tweaked and extended for the recent mechanics. The ordinary piglins now get scared by soul torches or the zombified piglins and fall down a separate trap, which stops them filling up the mob cap and reducing the rates. Added a second sorting line and switched the furnaces for blast furnaces to keep up with the new, improved rates.
 
 2020-10-16: New blaze farm added. Follow the signs in the nether fortress, or the orange carpet path on the nether roof.
 
