@@ -1,10 +1,14 @@
 This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
 
+2021-01-31: Note block arrangement of the first prelude from Bach's Well-Tempered Klavier built in the desert under Rainbow Spaceship One, featuring map art of J. S. Bach. The mystery villager killer in Spawntown has struck again and all the villagers are gone, apart from a couple who are trapped, plus the inhabitants of Irondene, who are alive but not producing babies to repopulate the village. At the same time, somehow, we still have a problem with excess iron golems.
+
+2021-01-16: Realm now on 1.16.5. Music disc farm built, so free music discs of all tunes now available in the nether hub. The farm is through a portal to the SW of the Rainbow area, pink path on the nether roof. Also a flushing multi-mob farm next to it.
+
 2020-11-28: Tree farm! In the big cooling tower. Instructions on the lectern.
 
-2020-11-23: New squid farm for ink sacs. Follow the winding black path south from the Rainbow Palace, through the library, and on, then zoom up the bubble column and wait for the ink sacs to arrive. Doesn't work if anyone else is in the overworld.
+2020-11-23: New squid farm for ink sacs. Follow the winding black path south from the Rainbow Palace, through the library, and on, then zoom up the bubble column and wait for the ink sacs to arrive. Doesn't work properly if anyone else is in the overworld.
 
-2020-11-??: Realm now on 1.16.4. Gold/XP farm tweaked and extended for the recent mechanics. The ordinary piglins now get scared by soul torches or the zombified piglins and fall down a separate trap, which stops them filling up the mob cap and reducing the rates. Added a second sorting line and switched the furnaces for blast furnaces to keep up with the new, improved rates.
+2020-11-??: Realm now on 1.16.4. Gold/XP farm tweaked and extended for the recent mechanics. The ordinary piglins now get scared by soul torches or the zombified piglins and fall down a separate trap, which stops them filling up the mob cap and reducing the rates. Added a second sorting line and switched the furnaces to blast furnaces to keep up with the new, improved rates.
 
 2020-10-16: New blaze farm added. Follow the signs in the nether fortress, or the orange carpet path on the nether roof.
 
