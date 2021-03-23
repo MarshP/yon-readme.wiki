@@ -19,3 +19,7 @@ A mysterious **red and white striped pylon** is high above JMcK's mountain base.
 The **Great Nether Railway** is the largest build on the realm and takes 8 mins+ in the nether (an hour's overworld minecart journey). As well as being huge it's attractive in its own right, and goes to our first **Woodland Mansion** at 18350, -14757 overworld.
 
 If you want to see a coral wonderland, head for **Brightyon**, situated near warm oceans (at 4914, 1337 overworld) - take the nether rail branch line from between the Rainbow Castle and Deadsville portals. There is a research station, with three large glass laboratories linked by an underwater glass tunnel, and visiting Professor Bob McCrachan.
+
+Gawp in wonder like a small child at Korvar's **Hole**. Follow the Naughty Path in white from The Fingers just south of Deadsville, thread your way to the portal round the back of the Deadsville portal, or follow the grey path on the nether roof.
+
+Go sightseeing in the new nether biomes at Clactyon-on-Lava. Wear a gold helmet to avoid piglin rage. Take the ice boatway or railway on the nether roof from near the Rainbow Castle, changing direction at Clapyon Junction where there's a piglin bartering station.
