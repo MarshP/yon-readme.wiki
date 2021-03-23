@@ -6,12 +6,14 @@ Dyes in small amounts are useful for e.g. dying armour, text on signs, collars o
 
 For getting dyes in quantity, for a big building project, you'll want a farm for the dye. Here are the main relevant farms for dyes:
 
-* Flower farm: In green dome south of the Library beyond the suspension bridge. There are two wings. Misc flowers - Poppy (red), Dandelion (yellow), Azure Bluet, Oxeye Daisy (both light gray), Cornflower (blue) - and Tulips - Red, Orange, Pink, Light Gray. Uses bonemeal. Quite inefficient in bonemeal since you can't control which flowers will grow, so most of the flowers produced will be usually no use to you, but it may be the least bad option for Cornflowers/blue dye.
-* Tall flower farm: In the big cooling tower. Rose bushes (red), Sunflower (yellow), Lilac (magenta), Peony (pink). You can get a new flower by using bonemeal on one of these in the ground, which gets you two dye for one bonemeal, so this is often efficient. For most purposes just doing it by hand will quickly get you more than you need, but if you need ridiculous quantities there's a fast farm for it in the Big Cooling Tower.
-* Sea pickle farm: In the big cooling tower. Produces sea pickles with bonemeal, absurdly fast, which you smelt in to lime dye.
-* Squid farm: Along black path south of the Library. Produces ink sacs (black) for free.
-* Iron farm: Produces red poppies for free.
-* Cactus farm: Produces cactus (green) for free.
+Farm | Location | Notes
+---|---|---
+Flower farm | In green dome south of the Library beyond the suspension bridge. | There are two wings. Misc flowers - Poppy (red), Dandelion (yellow), Azure Bluet, Oxeye Daisy (both light gray), Cornflower (blue) - and Tulips - Red, Orange, Pink, Light Gray. Uses bonemeal. Quite inefficient in bonemeal since you can't control which flowers will grow, so most of the flowers produced will be usually no use to you, but it may be the least bad option for Cornflowers/blue dye.
+Tall flower farm | In the big cooling tower. | Rose bushes (red), Sunflower (yellow), Lilac (magenta), Peony (pink). You can get a new flower by using bonemeal on one of these in the ground, which gets you two dye for one bonemeal, so this is often efficient. For most purposes just doing it by hand will quickly get you more than you need, but if you need ridiculous quantities there's a fast farm for it in the Big Cooling Tower.
+Sea pickle farm | In the big cooling tower. | Produces sea pickles with bonemeal, absurdly fast, which you smelt in to lime dye.
+Doug's squid farm | Along black path south of the Library. | Produces ink sacs (black) for free.
+Iron farm | Portal just outside the nether hub to the NW. | Produces red poppies for free.
+Cactus farm | Portal on the nether roof on the route to the Guardian farm | Produces cactus (green) for free.
 
 Flowers grow when you bonemeal dirt or grass. In plains, each X/Z coordinate will grow either miscellaneous flowers (poppy, dandelion, azure bluet, cornflower) or tulips. In flower forests, each X/Z coordinate has one specific flower that will grow on that block (a colour gradient). In swamps, only blue orchids (light blue) grow. In all other biomes, only poppies and dandelions spawn.
 
