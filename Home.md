@@ -14,6 +14,7 @@
   * [[Nether Transport]]
   * [[End Transport]]
 * **[[Landmarks]]**
+* **[[Dyes]]**
 * **[[Gallery]]**
 * **[[Updates timeline]]**
 
