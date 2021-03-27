@@ -10,7 +10,7 @@ Mob and resource farms are built mainly for general use. If guests are ***not***
 
 **Obsidian** can be renewably farmed by entering [The End](end-transport), digging up the platform on which you land, exiting The End and repeating. The massive obsidian pillars near the dragon egg will also renew when we respawn a dragon, but not before then.
 
-**Wood** for sharing can be found in a chest in the tree farm by the west wall of [MAMP's base](player-bases). Also growing in the larger [slime farm](mob-farms).
+**Wood** for sharing can be found in a chest in the tree farm by the west wall of [MAMP's base](player-bases). Also growing in the larger [slime farm](mob-farms). And in the tree farm in the big cooling tower, see below.
 
 Many of these resource farms require bonemeal as an input. That can be got by crafting bones any skeleton or multi-mob farm - the current fastest production is probably Doug's Flushing Mob Farm (pink portal on the nether roof from the Rainbow Castle).
 
