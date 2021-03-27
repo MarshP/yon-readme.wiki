@@ -23,3 +23,5 @@ If you want to see a coral wonderland, head for **Brightyon**, situated near war
 Gawp in wonder like a small child at Korvar's **Hole**. Follow the Naughty Path in white from The Fingers just south of Deadsville, thread your way to the portal round the back of the Deadsville portal, or follow the grey path on the nether roof.
 
 Go sightseeing in the new nether biomes at **Clactyon-on-Lava**. Wear a gold helmet to avoid piglin rage. Take the ice boatway or railway on the nether roof from near the Rainbow Castle, changing direction at **Clapyon Junction** where there's a piglin bartering station.
+
+Follow a trail of amazing **one-chunk tower builds** along z=1024.
