@@ -3,7 +3,7 @@
 
 The **Overworld Railway** built by MrTrousers runs from the western edge of Spawntown to the heart of Squaresville, right by the [bookshop](landmarks). It's a fun ride with automated cart service and collection. Though largely safe, sections are unlit and unglassed, so use the train at night only if properly equipped. If you set off a creeper, remember to effect repairs!
 
-The **Savannah Plateau Pedestrian Expressway (SPPE)** built by MAMP is useful if you want to travel north-south, but are near the savannah, making it irksome to get to the railway which is far to the west. The SPPE has literal jumping-off points to get to Yondinium and the Gravel Path, by falling into water or elytra flight.
+The **Savannah Plateau Pedestrian Expressway (SPPE)** built by MAMP is useful if you want to travel north-south, but are near the savannah, making it irksome to get to the railway which is far to the west. The SPPE has literal jumping-off points to get to Yondinium and the Old Gravel Path, by falling into water or elytra flight.
 
 * There is a concealed path just east of the SPPE, running parallel to it. This is useful to join the SPPE from ground level without travelling to either end first.
 
@@ -19,7 +19,7 @@ The **Blue Streak** is a blue ice boatway lit by End rods and built by DgC. It g
 6. Break the boat (but not the ice!) to get it out of the way for other travellers.
 7. If you borrowed a boat from a chest where you started, put it in the chest at the end for others.
 
-The **Gravel Path** is _mainly_ made of gravel and runs east-west all the way from Deadsville just south of the Rainbow Castle, through Cooling Tower Number 1, under the SPPE, through Squaresville near the bookshop, to the swamp near OG's house. This is an underrated method of transport right through our central realm, ripe for improvement and protection.
+The **Old Gravel Path** has been upgraded to gravel, andesite, and stone, edged with smooth stone, lit with end rods and lanterns, and shaded by birch trees on the flat outside the towns. It runs east-west all the way from Swamp End by the wooden bridge that leads to OG's house, under the SPPE, through Squaresville by the Bookshop, through the big Cooling Tower and the Library, then to Deadsville south of the Rainbow Castle and on to the Rainbow Ranch before ending in the sea. There are periodic destination sign marker posts.
 
 The **Pinkway** is a purpur elevated path running from the Rainbow Castle to the SPPE very near MAMP & JK's cliffside house, built by DgC.
 
