@@ -1,5 +1,12 @@
 This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
 
+2021-09-14: Shulker farm built! With safe viewing gallery in the nether and overworld. Magenta path on the nether roof from the Rainbow Castle. Free shulker shells in the Free Shit chest in the nether hub.
+
+2021-09-??: Three new roads built:
+* One is mostly east-west from Spawntown to the Flushing Mob Farm. It starts just west of Spawntown and wraps round it, past the gold farm water elevator in Il Torrione, past Juliet's base, through the Mossque, then on to the Flush Mob farm. 
+* Another goes mostly north-south, starting from the Flush Mob farm, south-west then south past the Rainbow Spaceport and Hexahelix, through the Rainbow Castle, over the Rainbow Bridge, crossing the Old Gravel Path at Deadsville, then on south with a junction to the red suspension bridge, then round through the desert, sneaking through tunnels to the east of Roundwell, before ending near Damian's pyramid thing.
+* And the third goes mostly east-west from south of Yondinium/Cerulean Sands, under the SPPE, through the Big Cooling Tower, through the ordinary-sized cooling tower, past the Rainbow Palace, through the courtyard in front of the Rainbow Castle, under the north end of the Rainbow Farming Area, just south of the Semi-Submersible Villager Trading Hall, then curving round to the south-east to the Rainbow Ranch.
+
 2021-07-06: Realm now on 1.17.1. Useful new 1.17 items now in chests in nether hub, including moss, dripleaf, dripstone, amethyst shards, glow lichen, and a spyglass. New moss farm in the big cooling tower, and also a glow lichen duplicating station. New build: the Mossque, go to the Rainbow Flush Mob Farm (pink wool) and follow the path over the bridge to the desert.
 
 2021-06-10: Realm now on 1.17! Drowned farms now also give copper ingots, ink sac farm has stopped working. The Old Gravel Path has been upgraded and now goes from near Janet's not-mushroom house, past the swamp near Olly's base, through Squaresville, through the big Cooling Tower, the Library, Deadsville, and the Rainbow Ranch, and on eventually to the Sea, with numerous bridges and a tunnel along the way. (The suspension bridge goes in parallel and is visible from there in parts).
