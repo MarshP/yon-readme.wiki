@@ -1,7 +1,6 @@
 This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
 
-2021-09-14: Shulker farm built! With safe viewing gallery in the nether and overworld. Magenta path on the nether roof from the Rainbow Castle. Free shulker shells in the Free Shit chest in the nether hub.
-
+2021-09-14: Shulker farm built! With safe viewing gallery in the nether and overworld. Magenta path on the nether roof from the Rainbow Castle. Free shulker shells in the Free Shit chest in the nether hub. The seed shulker came from an End City around -600 ~ -2900 (please leave any others there as future spares). New canal from outside Spawntown built to transport it to the river/canal network.
 2021-09-??: Three new roads built:
 * One is mostly east-west from Spawntown to the Flushing Mob Farm. It starts just west of Spawntown and wraps round it, past the gold farm water elevator in Il Torrione, past Juliet's base, through the Mossque, then on to the Flush Mob farm. 
 * Another goes mostly north-south, starting from the Flush Mob farm, south-west then south past the Rainbow Spaceport and Hexahelix, through the Rainbow Castle, over the Rainbow Bridge, crossing the Old Gravel Path at Deadsville, then on south with a junction to the red suspension bridge, then round through the desert, sneaking through tunnels to the east of Roundwell, before ending near Damian's pyramid thing.
