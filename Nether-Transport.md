@@ -1,6 +1,6 @@
 > Transport
 
-There are two nether transport networks, one at ground level (or anyway below the roof), and one just above the nether roof.
+There are two nether transport networks, one at ground level (or anyway below the roof), and one just above the nether roof. Above the roof is the easiest to navigate.
 
 >> Nether Transport - ground level
 
@@ -25,7 +25,7 @@ An **automated railway station** is under construction by MrTrousers; signs indi
 
 >> Nether transport - roof level
 
-Above the nether roof is a network of carpet paths. It's safer up here (no mobs spawn at all), there's nothing in the way, and it's marginally faster if you have elytra. 
+Above the nether roof is a network of carpet paths. It's safer up here (no mobs spawn at all), there's nothing in the way, and it's faster if you have elytra because you can fly more-or-less dead straight. 
 
 Portals at the top of water elevators in the overworld connect to nether roof portals, at Spawntown, the Iron Farm, the Guardian Farm, the Rainbow Castle, Brightyon, and a new water elevator complex in the desert for the Gold/XP farm. The desert water elevator also has a section  all the way up to near build height, so you don't need the railway to the farm any more.
 
@@ -34,12 +34,13 @@ Routes from the nether hub:
 * White = Iron Farm
 * Yellow = Gold farm (short)
 * Orange = New Blaze Farm
-* Rainbow - Rainbow Castle
-* Grey - the Hole
+* Rainbow = Rainbow Castle
+* Grey = the Hole
 
 Routes from the Rainbow Castle:
 * Rainbow = back to nether hub (!)
 * Lime = Raid Farm (emeralds)
+* Magenta = Shulker farm
 * Pink = Flushing mob farm / music disc farm
 * Brown = Pillager outpost (no water elevator)
 * Blue = Brightyon on Sea
