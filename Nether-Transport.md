@@ -41,7 +41,8 @@ Routes from the Rainbow Castle:
 * Rainbow = back to nether hub (!)
 * Lime = Raid Farm (emeralds)
 * Magenta = Shulker farm
-* Pink = Flushing mob farm / music disc farm
+* Pink = Flushing mob farm / music disc farm / Cardingyon Sheds & Flying Bum
+* Red = Brickworks
 * Brown = Pillager outpost (no water elevator)
 * Blue = Brightyon on Sea
 * Ice boat = Clapyon Junction and then Clactyon on Lava, new nether biomes
