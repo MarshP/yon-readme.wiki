@@ -4,6 +4,8 @@ This page aims to give a quick highlight of major changes on Yon, so returning p
 
 2022-12-22: If you want the Caves & Cliffs advancement, there's a big hole in the desert to the south of the Rainbow Castle down to bedrock and a scaffolding tower up to build height. You can fall from the top to the bottom of the world and not die thanks to the water. Also a route in to new tunnels beneath the Rainbow Castle connecting to a largish new 1.18 cave.
 
+2022-12-10: Realm now on 1.18.1! A fix for an issue with fog that made it hard to see very far, and for an issue that disappeared bees. Also patched the log4j vulnerability.
+
 2021-11-30: Realm now on 1.18! New terrain under the old: previous bedrock layer around y=0 replaced with deepslate and new terrain all the way down to y=-64, and build height now goes up much higher. Ordinary mobs now only spawn in light level 0. Spawn rates on most mob farms substantially reduced by the change to build heights, including the gold/XP farm which is now only just self-sustaining.
 
 2021-10-27: New build: Brickworks! A tribute to the recently-demolished Stewartby Brickworks. From the Rainbow Castle, follow the red path on the nether roof or head NE inside.
