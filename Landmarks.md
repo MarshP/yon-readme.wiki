@@ -4,7 +4,7 @@ There are **several villages** of different styles or themes. Feel free to help 
 
 See interesting houses including the **pretty pagoda** and **treehouse** (a house made of trees) south of Squaresville. Also **Korvar's gigantic pagoda** east of Spawntown cannot be missed (whether or not you want to).
 
-At the [Rainbow Castle](player-bases) see incredible mega builds of **dinosaur**, **spaceship** and **hexa-helix**. Also a **scale model of the Rainbow Castle** and a music station playing Prelude 1 in C from Bach's Well-Tempered Klavier. Don't forget to check out the nearby **Rainbow Palace** and  **Circus Maximus** chariot raceway, the upper and lower **Rainbow Tunnels**, and the **Library**.
+At the [Rainbow Castle](player-bases) see incredible mega builds of **dinosaur**, **spaceship** and **hexa-helix**. Also a **scale model of the Rainbow Castle** and a music station playing Prelude 1 in C from Bach's Well-Tempered Klavier. Don't forget to check out the nearby **Rainbow Palace** and  **Circus Maximus** chariot raceway, the upper and lower **Rainbow Tunnels**, the **Library**, and the deep hole in the desert where you can safely fall from build height to full 1.18 depths.
 
 Between Spawntown and Yondinium to their west, and the Rainbow complex to their east, you'll find the six **Cooling Towers**, in decreasing height order as you go north, a tribute to the now-demolished Didcot A Power Station. Number 1, located above the End Portal and Stronghold, goes all the way to max build height (y=255), Number 2 is built to actual size (114 m high), and some glowing green goo is being dumped in Number 3. They're easily visible from the Pinkway (between MAMP's base and the Rainbow Castle) and also from the Savannah Plateau Pedestrian Expressway if you have your render distance set far enough.
 
@@ -26,4 +26,4 @@ Go sightseeing in the new nether biomes at **Clactyon-on-Lava**. Wear a gold hel
 
 Follow a trail of amazing **one-chunk tower builds** along z=1024.
 
-The **Mossque**, the **Cardingyon Sheds** and **Flying Bum**, and the **Brickworks** are all next to each other and linked by road. Take the pink portal in the nether to the Flushing Mob Farm, from where you can see the Mossque and Sheds, or take the red portal to the Brickworks.
+The **Mossque**, the **Cardingyon Sheds** and **Flying Bum**, and the **Brickworks** (a tribute to the now-demolished Stewartby Brickworks) are all next to each other and linked by road. Take the pink portal in the nether to the Flushing Mob Farm, from where you can see the Mossque and Sheds, or take the red portal to the Brickworks.
