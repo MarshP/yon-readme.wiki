@@ -25,3 +25,5 @@ Gawp in wonder like a small child at Korvar's **Hole**. Follow the Naughty Path 
 Go sightseeing in the new nether biomes at **Clactyon-on-Lava**. Wear a gold helmet to avoid piglin rage. Take the ice boatway or railway on the nether roof from near the Rainbow Castle, changing direction at **Clapyon Junction** where there's a piglin bartering station.
 
 Follow a trail of amazing **one-chunk tower builds** along z=1024.
+
+The **Mossque**, the **Cardingyon Sheds** and **Flying Bum**, and the **Brickworks** are all next to each other and linked by road. Take the pink portal in the nether to the Flushing Mob Farm, from where you can see the Mossque and Sheds, or take the red portal to the Brickworks.
