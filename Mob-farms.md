@@ -14,7 +14,7 @@
 
 **NOTE 6:** Good news! As of Nov 2019, we have a new iron farm that works with the new village mechanics. At least, until they change again. Same portal as the old iron farm, which has been converted in to a villager breeding station. Help yourself to villagers if you want some: they will automatically repopulate themselves.
 
-**NOTE 7:** Bad news! As of 1.18/Dec 2020, many of the general mob farms are less productive because fewer mobs spawn, thanks to the new terrain generated under y=0 and complex mechanics around spawning.
+**NOTE 7:** Bad news! As of 1.18, Dec 2021, many of the general mob farms are less productive because fewer mobs spawn, thanks to the new terrain generated under y=0 and complex mechanics around spawning.
 
 Mob and resource farms are built mainly for general use. If guests are ***not*** welcome to take resources that will be noted below. Just try to leave something for the next guest.
 
