@@ -47,8 +47,10 @@ If you want coloured wool in quantity, the traditional and often best way is to 
 Colours | Location
 ----|----
 Rainbow (red, orange, yellow, lime, blue, purple) | Free wool available in the Rainbow Castle visitor centre. Flock available for shearing at the Rainbow Ranch, a little beyond the Rainbow Castle.
-White (with a bit of greys and blacks) | Inside the Rainbow Palace.
+White (with a bit of greys and blacks) | Inside the Rainbow Palace. [Herd appears to have despawned, alas.]
 Yellow | Spawntown
 Black, yellow, green (many) | Outside MrTrousers' place by the railway
 Black, green, white | Marsh's base
 Green, cyan, lime, yellow | Deadsville
+
+There's also an automatic wool farm outside the Rainbow Castle where the sheep can be dyed appropriately.
