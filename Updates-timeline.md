@@ -1,5 +1,7 @@
 This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
 
+2022-10-06: Realm now on 1.19.2! Lots of things, haven't updated here for ages. Marsh has an amazing maze deep under his base. Many new things along the nether roof ice boatway south from Clapyon Junction (change from Rainbow Castle): Froglight farm with Deep Dark through portal, mangrove swamp biome, wither skeleton farm, ghast farm. The big map has moved from the map cave in the Rainbow Castle (now a spa) to a new map building further east (easy find through the nether).
+
 2022-01-13: New build: Cardingyon Sheds and Flying Bum! A tribute to the Cardington Sheds south of Bedford and the Airlander hybrid airship that is based there. Use the Flushing Mob Farm portal (pink) in the nether to the NE of the Rainbow Castle, in between the Mossque and the Brickworks.
 
 2022-12-22: If you want the Caves & Cliffs advancement, there's a big hole in the desert to the south of the Rainbow Castle down to bedrock and a scaffolding tower up to build height. You can fall from the top to the bottom of the world and not die thanks to the water. Also a route in to new tunnels beneath the Rainbow Castle connecting to a largish new 1.18 cave.
