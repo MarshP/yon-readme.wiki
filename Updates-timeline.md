@@ -1,5 +1,7 @@
 This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
 
+2023-02-01: An iron golem statue now gazes wistfully over the iron farm. And there's a clay farm in the Big Cooling Tower.
+
 2022-12-28: New Void Trading System. Good for obtaining villager trades in bulk without them locking. Go to The End, turn right as you climb out of the obsidian spawning pad or follow the soul sand path to the bubble column. Instructions on the lectern underneath the platform on the far side. Also new iron golem statue by iron farm.
 
 2022-12-19: Realm now on 1.19.3. The Rainbow Castle has had some remodelling: there are new and taller towers (the Central Tower now goes up to the new build limit of y=319), more flags, and some rainbow bridges. Plus a bit of sorting out. The top is now out of view from the bottom.
