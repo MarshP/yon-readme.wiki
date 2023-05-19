@@ -19,6 +19,8 @@ The **Blue Streak** is a blue ice boatway lit by End rods and built by DgC. It g
 6. Break the boat (but not the ice!) to get it out of the way for other travellers.
 7. If you borrowed a boat from a chest where you started, put it in the chest at the end for others.
 
+>>Roads
+
 The **Old Gravel Path** has been upgraded to gravel, andesite, and stone, edged with smooth stone, lit with end rods and lanterns, and shaded by birch trees on the flat outside the towns. It runs east-west all the way from the lake near J's not-mushroom house, past Swamp End by the wooden bridge that leads to OG's house, through Squaresville by the Bookshop, under the SPPE, through the big Cooling Tower and the Library, then to Deadsville south of the Rainbow Castle and on to the Rainbow Ranch before ending in The Sea. There are periodic destination sign marker posts, and numerous bridges of various designs. [Smooth stone edge, gravel/andesite/stone]
 
 There are three other major roads of similar standard, with edging, end rod/lantern lighting, and bridges, but without sign markers or trees:
