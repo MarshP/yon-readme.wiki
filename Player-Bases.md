@@ -1,5 +1,5 @@
-> Useful Locations
->> Player Bases
+## Useful Locations
+### Player Bases
 
 Players can be found near their main bases a lot of the time, as this is also where their trades and food farms are likely to be. These are also good places to leave trade goods, notes (as signs or written books), borrow items, etc.
 
