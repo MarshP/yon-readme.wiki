@@ -1,5 +1,5 @@
-# Useful Locations
-## Maps
+## Useful Locations
+### Maps
 
 There are display maps in various places:
 
