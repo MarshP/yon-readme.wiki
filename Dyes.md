@@ -33,7 +33,7 @@ Light Blue | Blue orchid. COMBINE blue and white dyes. | Blue orchid is the only
 Blue | Cornflower. Lapis Lazuli (needs smelting). | Cornflower at the flower farm. Trading with cleric villagers for Lapis Lazuli (1 emerald each, 12 until locked).
 Purple | COMBINE blue and red dyes. | (n/a)
 Magenta | Lilac (2). Alium. COMBINE purple and pink dyes OR red and blue and pink dyes OR two red and blue and white dyes. | Lilac in the tall flower farm. Alium only grows in Flower Forest.
-Pink | Peony (2). Pink tulips. COMBINE red and white dyes. | Peony in the tall flower farm. Pink tulips in the flower farm.
+Pink | Peony (2). Pink tulips. Pink petals. COMBINE red and white dyes. | Peony in the tall flower farm. Pink tulips in the flower farm.
 Brown | Cocoa beans. | There's a big wall of cocoa beans at Brightyon-on-Sea.
 Black | Ink Sacs. Wither Roses. | Squid farm. Swimming around the rivers killing squid. There is a setup for dispensing eggs to get chickens to be killed by the wither in the wither-killing area in the nether to get wither roses, but this is a terrible way to get black dye.
 Gray | COMBINE black and white dye. | (n/a)
