@@ -1,6 +1,6 @@
 This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
 
-2023-06-23: Realm now on 1.20.1. There is now a BioBank in the lending part of the Potlatch Cave in the Nether Hub, with a stack of just about every plant or crop in the game, so you can restock or find that thing you're missing. (Including cherry saplings and pink petals.) Numerous builds: an awesome maze under MAMP's base, an Atomiyon (5/3 scale model of the Atomium in Brussels) between the Mossque and the Circus Maximus, a big bamboo farm in DgC's farming area, and a goat horn farm - the music bit of the Potlatch Cave now has one of every possible goat horn for you to tootle.
+2023-06-23: Realm now on 1.20.1. There is now a BioBank in the lending part of the Potlatch Cave in the Nether Hub, with a stack of just about every plant or crop in the game, so you can restock or find that thing you're missing. (Including cherry saplings and pink petals.) Numerous builds: an Atomiyon (5/3 scale model of the Atomium in Brussels) between the Mossque and the Circus Maximus, a big bamboo farm in DgC's farming area, and a goat horn farm - the music bit of the Potlatch Cave now has one of every possible goat horn for you to tootle.
 
 2023-02-01: An iron golem statue now gazes wistfully over the iron farm. And there's a clay farm in the Big Cooling Tower.
 
