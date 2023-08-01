@@ -2,7 +2,7 @@
 
 There are **several villages** of different styles or themes. Feel free to help expand them, in keeping with taste and maintaining perimiter security.
 
-See interesting houses including the **pretty pagoda** and **treehouse** (a house made of trees) south of Squaresville. Also **Korvar's gigantic pagoda** east of Spawntown cannot be missed (whether or not you want to).
+See interesting houses including the **pretty pagoda** and **treehouse** (a house made of trees) south of Squaresville. Also **Korvar's gigantic pagoda** east of Spawntown cannot be missed (whether or not you want to). It's also currently home to the Dragon Egg.
 
 At the [Rainbow Castle](player-bases) see incredible mega builds of **dinosaur**, **spaceship** and **hexa-helix**. Also a **scale model of the Rainbow Castle** and a music station playing Prelude 1 in C from Bach's Well-Tempered Klavier. Don't forget to check out the nearby **Rainbow Palace** and  **Circus Maximus** chariot raceway, the upper and lower **Rainbow Tunnels**, the **Library**, and the deep hole in the desert where you can safely fall from build height to full 1.18 depths. There's much below as well, including a swimming pool, slime farm, and large tunnel network.
 
