@@ -1,6 +1,6 @@
 This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
 
-2023-08-08: In case the new villager changes in upcoming 1.20.2 make it much harder, we now have an Enchanting Hall with a Librarian selling every single enchanted book available by trading (i.e. excluding Soul Speed and Swift Sneak), in the marsh N of the Brickworks. Also updated the Maps page here
+2023-08-08: In case the new villager changes in upcoming 1.20.2 make it much harder, we now have an Enchanting Hall with a Librarian selling every single enchanted book available by trading (i.e. excluding Soul Speed and Swift Sneak), in the marsh N of the Brickworks. Also updated the [Maps](../maps) page here with schematic maps.
 
 2023-07-31: DnC's chain of amazing follies has been extended over time and now has easier nether portal access, either inside via the Beetown portal (just keep going in a straight line) or on the nether roof - follow the purple carpet path. Growing unusual mob menagerie on the nether roof by the Rainbow Castle portal, including allays and camels. (Help yourself to breeding.) Oh and also the Dragon Egg was moved from The End some time ago and is currently on display in Korvar's pagoda at Spawntown.
 
