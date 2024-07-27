@@ -11,6 +11,9 @@ There are display maps in the world in various places:
 * Korvar made a massive overworld map of his [Great Nether Railway](nether-travel), at the cabin outside the Mansion at the end
 * [The End](end-travel), in middle of central island, near exit portal and ladder to ice boat railway
 
+![Map 2024-07-27_16 52 33](https://github.com/user-attachments/assets/5c01fe39-48f5-418c-9080-21730ae135f6)
+
+
 And here are some schematic maps:
 ![map-core-roads](https://github.com/MarshP/yon-readme/assets/6057883/c37d99bb-6ed4-4682-b6fd-4b7a9dc59ed2)
 ![map-nether-roof-lines](https://github.com/MarshP/yon-readme/assets/6057883/5328a7af-a410-4193-80a3-67bff61cfc2b)
