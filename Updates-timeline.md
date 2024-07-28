@@ -6,7 +6,7 @@ This page aims to give a quick highlight of major changes on Yon, so returning p
 
 2023-12-29: Realm now on 1.20.4. New hoglin farm on the nether roof, near Clactyon-on-Lava. Plentiful cooked porkchops now available in the nether hub potlatch cave.
 
-2023-08-08: In case the new villager changes in upcoming 1.20.2 make it much harder, we now have an Enchanting Hall with a Librarian selling every single enchanted book available by trading (i.e. excluding Soul Speed and Swift Sneak), in the marsh N of the Brickworks. Also updated the [Maps](Maps) page here with schematic maps.
+2023-08-08: In case the new villager changes in upcoming 1.20.2 make it much harder, we now have an Enchantment Hall with a Librarian selling every single enchanted book available by trading (i.e. excluding Soul Speed and Swift Sneak), in the marsh N of the Brickworks. Also updated the [Maps](Maps) page here with schematic maps.
 
 2023-07-31: DnC's chain of amazing follies has been extended over time and now has easier nether portal access, either inside via the Beetown portal (just keep going in a straight line) or on the nether roof - follow the purple carpet path. Growing unusual mob menagerie on the nether roof by the Rainbow Castle portal, including allays and camels. (Help yourself to breeding.) Oh and also the Dragon Egg was moved from The End some time ago and is currently on display in Korvar's pagoda at Spawntown.
 
