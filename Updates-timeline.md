@@ -1,6 +1,6 @@
 This page aims to give a quick highlight of major changes on Yon, so returning players can see what's new since they last played. It's in reverse-chronological order, so the newest things are at the top.
 
-2024-07-27: Realm now on 1.21. Breeze rods and wind charges available in the nether hub potlatch cave. Also a 'rare grooves' chest in the music section there with rare music discs for lending. New water tower added on the road from the Brickworks and Cardingyon sheds north towards the Enchantment Hall and Wheat Farm. Added a screengrab of the big floor map to the [Maps](Maps) page.
+2024-07-27: Realm now on 1.21. Breeze rods and wind charges available in the nether hub potlatch cave. Also a 'rare grooves' chest in the music section there with rare music discs for lending. New water tower added on the road from the Brickworks and Cardingyon sheds north towards the Enchantment Hall and Wheat Farm. Added a screengrab of the big floor map to the [Maps](Maps) page. Also 1.21 changes have nerfed the Stacking Raid Farm and the Void Trading System.
 
 2024-04-07: New wheat farm added in the marsh near the Enchanting Hall.
 
