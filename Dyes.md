@@ -30,7 +30,7 @@ Lime | Sea pickle. COMBINE green and white dyes. | Sea pickle farm will get you 
 Green | Cactus (needs smelting) | Cactus farm!
 Cyan | COMBINE green and blue dyes | (n/a)
 Light Blue | Blue orchid. COMBINE blue and white dyes. | Blue orchid is the only flower that grows in swamps, so going to the swampy bits and bonemealing randomly there might be worth a go if combining blue and white isn't easier.
-Blue | Cornflower. Lapis Lazuli (needs smelting). | Cornflower at the flower farm. Trading with cleric villagers for Lapis Lazuli (1 emerald each, 12 until locked).
+Blue | Cornflower. Lapis Lazuli (needs crafting). | Cornflower at the flower farm. Trading with cleric villagers for Lapis Lazuli (1 emerald each, 12 until locked).
 Purple | COMBINE blue and red dyes. | (n/a)
 Magenta | Lilac (2). Alium. COMBINE purple and pink dyes OR red and blue and pink dyes OR two red and blue and white dyes. | Lilac in the tall flower farm. Alium only grows in Flower Forest.
 Pink | Peony (2). Pink tulips. Pink petals. COMBINE red and white dyes. | Peony in the tall flower farm. Pink tulips in the flower farm.
