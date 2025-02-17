@@ -7,7 +7,7 @@
 
 ### Equipment
 * The **public smeltery** is at the south end of the nether hub. Please refuel after heavy use.
-* There is also a furnace **smeltery** in the Big Cooling Tower; there's chest minecarts to load each run of 16 furnaces with fuel, and another one to load the inputs, which is switchable between 32 and all 64 furnaces. Just beyond are four 8-way *blast furnace smelters*, if you have things that are faster smelted in blast furnaces. And nearby is a *lava farm* that produces lava just about fast enough to keep the large smeltery going.
+* There is also a furnace **smeltery** in the Big Cooling Tower; there's chest minecarts to load each run of 16 furnaces with fuel, and another one to load the inputs, which is switchable between 32 and all 64 furnaces. Just beyond are four 8-way **blast furnace smelters***, if you have things that are faster smelted in blast furnaces. And nearby is a **lava farm** that produces lava just about fast enough to keep the large smeltery going.
 * There are autocrafters for most **redstone components** in Mr Trousers' factory, NE of Spawntown.
 * There are **autocrafters** for bonemeal in to bone blocks, and string in to wool, at the top of the multi-mob flushing farms near the Cardingyon Sheds.
 
